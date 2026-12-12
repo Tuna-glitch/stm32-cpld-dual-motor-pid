@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Dual_Motor_Control.{B2C3D4E5-F6A7-8901-BCDE-FA2345678901}\\x64\\Debug\\pch.obj",
+            "outputs": [
+                "Dual_Motor_Control.{B2C3D4E5-F6A7-8901-BCDE-FA2345678901}\\x64\\Debug\\pch.h.obj.dt.module.json",
+                "Dual_Motor_Control.{B2C3D4E5-F6A7-8901-BCDE-FA2345678901}\\x64\\Debug\\pch.h.obj.dt.d.json",
+                "Dual_Motor_Control.{B2C3D4E5-F6A7-8901-BCDE-FA2345678901}\\x64\\Debug\\Dual_Motor_Control.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

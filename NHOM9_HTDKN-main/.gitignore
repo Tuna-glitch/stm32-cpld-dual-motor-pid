@@ -1,0 +1,27 @@
+# Keil uVision build artifacts & user state
+Firmware/Objects/
+Firmware/Listings/
+Firmware/DebugConfig/
+Firmware/*.uvguix.*
+Firmware/build_log.txt
+
+# Quartus II / MAX II generated build artifacts
+MAX II/db/
+MAX II/incremental_db/
+MAX II/simulation/
+MAX II/*.rpt
+MAX II/*.summary
+MAX II/*.done
+MAX II/*.qws
+MAX II/*.pin
+MAX II/*.dpf
+
+# Windows / Visual Studio / OS metadata
+Thumbs.db
+desktop.ini
+*.user
+*.suo
+*.log
+bin/
+obj/
+

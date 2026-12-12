@@ -1,0 +1,212 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#include ""res\\PID_Motion_Control.rc2""\r\n"
+    "#include ""afxres.rc""\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\PID_Motion_Control.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Dual Motor Control"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "Dual Motor PID & Velocity Control, v2.0",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "BTL Do Luong May Tinh - BKU",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "OK",IDOK,113,41,50,14,WS_GROUP
+END
+
+IDD_DUAL_MOTOR_CONTROL_DIALOG DIALOGEX 0, 0, 727, 369
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "BTL_HTDKN"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "Serial Communication",IDC_STATIC,7,7,218,70
+    LTEXT           "Port:",IDC_STATIC,14,20,20,8
+    COMBOBOX        IDC_COMBO_SERIALNAME,36,18,70,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Baud:",IDC_STATIC,112,20,22,8
+    COMBOBOX        IDC_COMBO_SERIALBAUD,136,18,84,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "Open Port",IDC_BUTTON_OPEN,36,37,71,17
+    LTEXT           "Status: Disconnected",IDC_STATIC_PORT_STATUS,131,42,76,8
+    GROUPBOX        "Receive Data",IDC_STATIC,234,6,478,72
+    EDITTEXT        IDC_LIST_RECEIVE,242,15,463,59,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL
+    GROUPBOX        "Motor 1 - PID Tuning",IDC_STATIC,7,85,301,66
+    LTEXT           "Kp:",IDC_STATIC,17,100,14,8
+    EDITTEXT        IDC_EDIT_M1_KP,33,98,61,12,ES_AUTOHSCROLL
+    LTEXT           "Ki:",IDC_STATIC,111,100,14,8
+    EDITTEXT        IDC_EDIT_M1_KI,127,98,63,12,ES_AUTOHSCROLL
+    LTEXT           "Kd:",IDC_STATIC,210,100,14,8
+    EDITTEXT        IDC_EDIT_M1_KD,229,98,60,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "SEND",IDC_BUTTON_M1_SEND,17,114,60,15
+    PUSHBUTTON      "TUNING",IDC_BUTTON_M1_TUNING,81,114,65,15
+    PUSHBUTTON      "GET DATA",IDC_BUTTON_M1_GET_PID,150,114,69,15
+    LTEXT           "PID M1 Status: Ready",IDC_STATIC_M1_PID_STATUS,17,135,206,8
+    GROUPBOX        "Motor 1 - Velocity Setting",IDC_STATIC,6,155,301,66
+    LTEXT           "Vel_Ref:",IDC_STATIC,14,169,28,8
+    EDITTEXT        IDC_EDIT_M1_VEL,43,167,40,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,87,169,15,8
+    LTEXT           "RMS:",IDC_STATIC,14,185,22,8
+    LTEXT           "0.00",IDC_STATIC_M1_RMS,43,185,40,8
+    PUSHBUTTON      "SENDSETTING",IDC_BUTTON_M1_SENDVEL,127,166,88,15
+    PUSHBUTTON      "RUN",IDC_BUTTON_M1_RUN,127,183,42,15
+    PUSHBUTTON      "GET",IDC_BUTTON_M1_GET_RMS,174,183,42,15
+    LTEXT           "Velocity M1 Status: Ready",IDC_STATIC_M1_OP_STATUS,14,204,206,8
+    GROUPBOX        "Motor 2 - PID Tuning",IDC_STATIC,6,224,301,66
+    LTEXT           "Kp:",IDC_STATIC,14,238,14,8
+    EDITTEXT        IDC_EDIT_M2_KP,30,236,61,12,ES_AUTOHSCROLL
+    LTEXT           "Ki:",IDC_STATIC,110,238,14,8
+    EDITTEXT        IDC_EDIT_M2_KI,126,236,63,12,ES_AUTOHSCROLL
+    LTEXT           "Kd:",IDC_STATIC,207,239,14,8
+    EDITTEXT        IDC_EDIT_M2_KD,228,237,60,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "SEND",IDC_BUTTON_M2_SEND,14,252,60,15
+    PUSHBUTTON      "TUNING",IDC_BUTTON_M2_TUNING,78,252,65,15
+    PUSHBUTTON      "GET DATA",IDC_BUTTON_M2_GET_PID,146,252,69,15
+    LTEXT           "PID M2 Status: Ready",IDC_STATIC_M2_PID_STATUS,14,273,206,8
+    GROUPBOX        "Motor 2 - Velocity Setting",IDC_STATIC,6,293,301,66
+    LTEXT           "Vel_Ref:",IDC_STATIC,14,307,28,8
+    EDITTEXT        IDC_EDIT_M2_VEL,43,305,40,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,87,307,15,8
+    LTEXT           "RMS:",IDC_STATIC,14,323,22,8
+    LTEXT           "0.00",IDC_STATIC_M2_RMS,43,323,40,8
+    PUSHBUTTON      "SENDSETTING",IDC_BUTTON_M2_SENDVEL,127,304,88,15
+    PUSHBUTTON      "RUN",IDC_BUTTON_M2_RUN,127,321,42,15
+    PUSHBUTTON      "GET",IDC_BUTTON_M2_GET_RMS,174,321,42,15
+    LTEXT           "Velocity M2 Status: Ready",IDC_STATIC_M2_OP_STATUS,14,342,206,8
+    GROUPBOX        "Motor 1 - Velocity Graph",IDC_STATIC,314,81,406,146
+    CONTROL         "",IDC_PIC_M1_VEL_GRAPH,"Static",SS_BLACKRECT | SS_NOTIFY,324,90,389,131
+    GROUPBOX        "Motor 2 - Velocity Graph",IDC_STATIC,314,229,406,130
+    CONTROL         "",IDC_PIC_M2_VEL_GRAPH,"Static",SS_BLACKRECT | SS_NOTIFY,323,239,390,115
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+    END
+
+    IDD_DUAL_MOTOR_CONTROL_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 720
+        BOTTOMMARGIN, 368
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_DUAL_MOTOR_CONTROL_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "&About Dual_Motor_Control..."
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#include "res\PID_Motion_Control.rc2"
+#include "afxres.rc"
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
